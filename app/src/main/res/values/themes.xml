@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Krot" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brown</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/grass</item>
+        <item name="android:statusBarColor">@color/grass_dark</item>
+    </style>
+</resources>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Убей крота</string>
+    <string name="choose_level">Выбери сложность:</string>
+    <string name="level_easy">Лёгкий</string>
+    <string name="level_medium">Средний</string>
+    <string name="level_hard">Сложный</string>
+    <string name="play">Играть</string>
+    <string name="records_title">Рекорды</string>
+    <string name="score">Очки: %d</string>
+    <string name="time">Время: %d</string>
+    <string name="result_title">Время вышло!</string>
+    <string name="result_score">Очки: %d</string>
+    <string name="result_accuracy">Точность: %d%% (попаданий %d из %d)</string>
+    <string name="new_record">Новый рекорд!</string>
+    <string name="best">Рекорд: %d</string>
+    <string name="play_again">Ещё раз</string>
+    <string name="to_menu">В меню</string>
+</resources>
